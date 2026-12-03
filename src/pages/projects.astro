@@ -11,9 +11,10 @@ import HorizontalCard from "../components/HorizontalCard.astro";
   <HorizontalCard
     title="Visual Comfort when interacting in AR"
     img="/rayneo.png"
-    desc="Augmented-reality (AR) systems often present virtual content at fixed focal distances, creating vergence–accommodation conflicts that can lead to visual fatigue, discomfort, and degraded performance. We are systematically evaluating how the distance of virtual content influence visual comfort and task performance, providing empirical guidance for more user-friendly AR design."
+    desc="Augmented-reality (AR) systems often present virtual content at fixed focal distances, creating vergence–accommodation conflicts that can lead to visual fatigue and discomfort. We study how focal distance affects blur perception and task performance while users switch attention between virtual instructions and real objects (Castner et al., 2026, IEEE ISMAR poster). Because optically induced blur has been linked to EEG and blink-rate markers of higher cognitive load, we are also interested in how blur and cognitive load interact in AR. These effects need to be evaluated on commercial AR devices under naturalistic conditions to give empirical guidance for more user-friendly AR design."
     url="#"
     badge="NEW"
+    tags={["Augmented Reality", "Visual Comfort", "Blur Perception", "Cognitive Load", "Commercial Devices"]}
   />
   <div class="divider my-0"></div>
   <HorizontalCard
@@ -21,6 +22,7 @@ import HorizontalCard from "../components/HorizontalCard.astro";
     img="/errordetect.png"
     desc="Even with optimized interfaces, misinterpretation of gaze remains a source of error, particularly when users unintentionally trigger commands or when gaze lingers without deliberate intent. To address this, we developed a novel anomaly detection framework for error recognition (Severitt et al., 2025, ETRA). By leveraging machine learning to model expected gaze patterns, our system can identify and correct outlier interactions in real time—reducing false activations and enhancing reliability without additional user burden. Collectively, this research forms a coherent strategy to tackle the core problem of intent recognition in gaze-based interaction for reaching and grasping. By viewing gaze not just as a pointing mechanism, but as a behavioral signal embedded in context and preference, we move toward systems that can anticipate intent, adapt dynamically, and recover gracefully from errors."
     url="#"
+    tags={["Eye Tracking", "Virtual Reality", "Anomaly Detection", "Gaze Interaction", "Machine Learning"]}
   />
 
   <div>
@@ -33,6 +35,7 @@ import HorizontalCard from "../components/HorizontalCard.astro";
     desc="Current grant proposal that investigates how ophthalmologists interact with AI decision-support systems for OCT analysis, focusing on usability rather than model accuracy alone. Using eye-tracking as an objective measure, it examines how AI support influences experts' visual search strategies, cognitive load, and workflow efficiency—particularly in 3D volumetric image interpretation. The research identifies how poorly designed interfaces can disrupt expert scanpaths, reduce trust, and hinder adoption despite strong diagnostic performance. Based on these insights, the project develops and evaluates a method for AI-supported differential diagnoses guided by expert gaze heuristics to improve efficiency, usability, and clinical integration."
     url="#"
     badge="Looking for Ophthalmologist Collaborators"
+    tags={["Expert Gaze", "Ophthalmology", "AI Decision Support", "Usability", "OCT"]}
   />
   <div class="divider my-0"></div>
   <HorizontalCard
@@ -40,22 +43,17 @@ import HorizontalCard from "../components/HorizontalCard.astro";
     img="/DentalET.png"
     desc="AI diagnostic support systems are increasingly embedded in clinical workflows, yet their effectiveness depends as much on human psychology as on model performance. This project emphasizes the cognitive and behavioral mechanisms underlying expert–AI collaboration by using eye-tracking and psychologically grounded behavior analysis to uncover why and how clinicians interact with AI systems. By identifying recurring interaction patterns across multiple medical specialties and levels of expertise, we aim to reveal shared and domain-specific principles of efficient, low-fatigue collaboration. These insights will enable the development of standardized, human-centered usability metrics and design guidelines that foster trust, motivation, and fluent AI adoption in real clinical practice."
     url="#"
-  />
-  <div class="divider my-0"></div>
-  <HorizontalCard
-    title="Demo Project 5"
-    img="/scanpath_wp.webp"
-    desc="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
-    url="#"
+    tags={["Expert-AI Collaboration", "Eye Tracking", "Cognitive Indicators", "Trust", "Usability Metrics"]}
   />
 
   <div>
     <div class="text-3xl w-full font-bold mb-5 mt-10">Scanpath Analysis and Classification</div>
   </div>
   <HorizontalCard
-      title="Demo Project 6"
-      img="/scanpath_wp.webp"
-      desc="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
-      url="#"
+      title="Gaze-informed object sequences for egocentric action recognition"
+      img="/gaze_action_recognition.jpg"
+      desc="Manually labeling areas of interest (AOIs) in dynamic scenes is time-consuming. Together with my Master's student Zhengyu Su, we developed a fully automatic pipeline in which gaze fixations guide the open-vocabulary detector YOLO-World to identify attended objects. These are encoded as temporally ordered token scanpaths and classified with a lightweight BiGRU, evaluated on the public EGTEA Gaze+ egocentric dataset, reaching a mean class accuracy of 76% on the two most frequent actions (Castner, Su & Wahl, 2026, ETRA). The pipeline relies on pretrained models and the code is openly available on GitHub."
+      url="https://github.com/CatsNur/gaze-informed-action-recognition"
+      tags={["Scanpath Classification", "Egocentric Vision", "Action Recognition", "YOLO-World", "Deep Learning"]}
   />
 </BaseLayout>
