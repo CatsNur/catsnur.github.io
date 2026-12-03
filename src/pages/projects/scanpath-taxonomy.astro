@@ -1,0 +1,16 @@
+---
+import PostLayout from "../../layouts/PostLayout.astro";
+import { Content } from "../../data/scanpath-taxonomy.md";
+---
+
+<PostLayout
+  title="Scanpath taxonomy"
+  description="A chapter of my 2020 doctoral dissertation that organizes 72 methods for temporal scanpath analysis, from areas of interest and string alignment to deep learning and medical expertise classification."
+  heroImage="/scanpath_taxonomy.png"
+  heroHeight={469}
+  badge="Doctoral Dissertation, 2020"
+  tags={[]}
+>
+  <a href="/projects" class="no-underline text-sm">&larr; Back to projects</a>
+  <Content />
+</PostLayout>
