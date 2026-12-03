@@ -3,6 +3,8 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 import HorizontalCard from "../../components/HorizontalCard.astro";
 import { getCollection } from "astro:content";
 import createSlug from "../../lib/createSlug"
+import { publications } from "../../data/publications";
+import type { Publication } from "../../data/publications";
 
 export async function getStaticPaths({ paginate }) {
   const posts = await getCollection("blog");
@@ -11,6 +13,15 @@ export async function getStaticPaths({ paginate }) {
 }
 
 const { page } = Astro.props;
+
+const escape = (s: string) =>
+  s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+const highlight = (authors: string) =>
+  escape(authors).replace(/(Castner, N\.)/g, "<strong>$1</strong>");
+
+const byYear: Record<number, Publication[]> = {};
+for (const pub of publications) (byYear[pub.year] ??= []).push(pub);
+const years = Object.keys(byYear).map(Number).sort((a, b) => b - a);
 ---
 
 <BaseLayout title="Publications" sideBarActiveItemID="publications">
@@ -87,5 +98,34 @@ const { page } = Astro.props;
 
   <div>
     <div class="text-3xl w-full font-bold mb-5 mt-10">List of all publications</div>
+    {
+      years.map((year) => (
+        <section class="mb-8">
+          <h3 class="text-xl font-bold text-secondary border-b border-base-300 pb-1 mb-3">
+            {year}
+          </h3>
+          <ol class="space-y-4">
+            {byYear[year].map((pub) => (
+              <li class="pl-4 border-l-4 border-base-300 hover:border-secondary transition-colors">
+                <div class="font-semibold">
+                  {pub.url ? (
+                    <a href={pub.url} target="_blank" rel="noopener" class="link link-hover">
+                      {pub.title}
+                    </a>
+                  ) : (
+                    pub.title
+                  )}
+                </div>
+                <div class="text-sm opacity-80" set:html={highlight(pub.authors)} />
+                <div class="text-sm italic opacity-70">
+                  {pub.venue}
+                  {pub.type && <span class="badge badge-outline badge-sm ml-2 not-italic">{pub.type}</span>}
+                </div>
+              </li>
+            ))}
+          </ol>
+        </section>
+      ))
+    }
   </div>
 </BaseLayout>
