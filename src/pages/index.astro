@@ -11,32 +11,32 @@ const last_posts = posts.slice(0, 3);
 
 <BaseLayout sideBarActiveItemID="home">
   <div class="pb-12 mt-5">
-    <div class="text-xl py-1">Dr.</div>
-    <div class="text-5xl font-bold">Nora Castner</div>
-    <div class="text-3xl py-3 font-bold">Post doctoral researcher, currently at ZEISS</div>
+    <div class="text-xl py-1 text-base-content/60">Dr.</div>
+    <div class="text-5xl font-normal tracking-tight">Nora Castner</div>
+    <div class="text-3xl py-3 font-normal hero-subtitle">Post doctoral researcher, currently at ZEISS</div>
     <div class="py-2">
-      <text class="text-lg">
+      <text class="text-lg text-base-content/70 leading-relaxed">
         I am a postdoctoral researcher at the ZEISS Vision Science Lab, specializing in digital visual healthcare and human-centric AI. 
         With a strong background in eye tracking and scanpath modeling, I collaborate with interdisciplinary teams to advance medical AI 
         applications and enhance user experience through innovative research.
       </text>
     </div>
-    <div class="mt-8">
-      <a  class="btn" href="https://scholar.google.com/citations?user=eQ0_I_MAAAAJ&hl=en&oi=ao" target="_blank" class="btn btn-outline ml-5">
+    <div class="mt-8 flex flex-wrap gap-3">
+      <a class="btn btn-primary normal-case font-normal rounded-xl" href="https://scholar.google.com/citations?user=eQ0_I_MAAAAJ&hl=en&oi=ao" target="_blank">
         Google Scholar
       </a>
-      <a class="btn" href="https://www.linkedin.com/in/nora-castner-ph-d/" target="_blank" class="btn btn-outline ml-5"> LinkedIn</a>
-      <a  class="btn" href="https://www.eye-tuebingen.de/labs/main-labs/zeiss-vision-science-lab" target="_blank" class="btn btn-outline ml-5">
+      <a class="btn btn-quiet" href="https://www.linkedin.com/in/nora-castner-ph-d/" target="_blank">LinkedIn</a>
+      <a class="btn btn-quiet" href="https://www.eye-tuebingen.de/labs/main-labs/zeiss-vision-science-lab" target="_blank">
         ZEISS Vision Science Lab
       </a>
-      <a class="btn" href="https://www.hci.uni-tuebingen.de/chair/team/nora-castner" target="_blank" class="btn btn-outline ml-5"> 
+      <a class="btn btn-quiet" href="https://www.hci.uni-tuebingen.de/chair/team/nora-castner" target="_blank">
         HCI Group Uni Tue </a>
       
     </div>
   </div>
 
   <div>
-    <div class="text-3xl w-full font-bold mb-2">Current Projects </div>
+    <div class="text-3xl w-full font-normal mb-2 pb-3 border-b border-base-300">Current Projects</div>
   </div>
 
   <HorizontalCard
@@ -45,6 +45,7 @@ const last_posts = posts.slice(0, 3);
       desc="Scientific consultant for ZEISS on visual comfort in augmented reality. We look at blur perception and task performance when users switch between virtual and real content, and how blur-related cognitive load (EEG, blink rate) fits into AR, evaluated on commercial devices (ISMAR 2026 poster)."
       url="#"
       badge="NEW"
+      badgeTone="accent"
       tags={["Augmented Reality", "Visual Comfort", "Blur Perception", "Cognitive Load"]}
   />
   <div class="divider my-0"></div>
@@ -54,6 +55,7 @@ const last_posts = posts.slice(0, 3);
       desc= "My research at the ZVSL was part of MAIA, focusing on bidirectional communication with an AI system allowing adaptive sensorimotor control for assistive robotic devices. This project has recently transitioned to GLIDE. More details on GLIDE will be available soon."
       url="https://site.unibo.it/maia-fetproact/en"
       badge="ERC Funded"
+      badgeTone="violet"
       tags={["Human-AI Interaction", "Assistive Robotics", "Sensorimotor Control"]}
   />
   <div class="divider my-0"></div>
@@ -63,6 +65,7 @@ const last_posts = posts.slice(0, 3);
       desc="Currently one of the full paper chairs for ETRA 2026. I have been actively involved in various roles at ETRA since 2022, with significant contributions when it was held in Tübingen, Germany in 2023."
       url="https://etra.acm.org/2026/"
       badge="Conference"
+      badgeTone="quiet"
       tags={["Eye Tracking", "Community Service", "Full Paper Chair"]}
   />
 

@@ -1,3 +1,61 @@
 .time-line-container>div:last-child .education__time>.education__line {
     display: none;
 }
+
+/* Theme toggle: show the icon for the theme you would switch to */
+.theme-toggle .theme-icon-moon { display: none; }
+[data-theme="nora-dark"] .theme-toggle .theme-icon-sun { display: none; }
+[data-theme="nora-dark"] .theme-toggle .theme-icon-moon { display: block; }
+
+/* Typography plugin colors follow the active theme */
+.prose {
+    --tw-prose-body: oklch(var(--bc));
+    --tw-prose-headings: oklch(var(--bc));
+    --tw-prose-lead: oklch(var(--bc) / 0.8);
+    --tw-prose-links: oklch(var(--p));
+    --tw-prose-bold: oklch(var(--bc));
+    --tw-prose-counters: oklch(var(--bc) / 0.7);
+    --tw-prose-bullets: oklch(var(--bc) / 0.5);
+    --tw-prose-hr: oklch(var(--bc) / 0.2);
+    --tw-prose-quotes: oklch(var(--bc));
+    --tw-prose-quote-borders: oklch(var(--bc) / 0.2);
+    --tw-prose-captions: oklch(var(--bc) / 0.7);
+    --tw-prose-code: oklch(var(--bc));
+    --tw-prose-pre-code: oklch(var(--bc));
+    --tw-prose-pre-bg: oklch(var(--b3));
+    --tw-prose-th-borders: oklch(var(--bc) / 0.2);
+    --tw-prose-td-borders: oklch(var(--bc) / 0.1);
+}
+
+/* Black-on-transparent brand icons need to be light on the dark theme */
+[data-theme="nora-dark"] .social-icons img {
+    filter: invert(1);
+}
+
+/* Sidebar navigation */
+.menu li > a { color: oklch(var(--bc) / 0.7); border-radius: 0.75rem; }
+.menu li > a:hover { background-color: oklch(var(--bc) / 0.06); color: oklch(var(--bc)); }
+.menu li > a.nav-active { background-color: oklch(var(--p) / 0.12); color: oklch(var(--p)); }
+
+/* Home hero */
+.hero-subtitle { color: oklch(var(--p)); }
+[data-theme="nora-dark"] .hero-subtitle { color: oklch(var(--s)); }
+.btn-quiet {
+    background: transparent;
+    color: oklch(var(--bc));
+    border: 1px solid oklch(var(--bc) / 0.3);
+    border-radius: 0.75rem;
+    font-weight: 400;
+    text-transform: none;
+}
+.btn-quiet:hover { background: oklch(var(--bc) / 0.06); border-color: oklch(var(--bc) / 0.5); }
+.btn-primary { text-transform: none; font-weight: 400; border-radius: 0.75rem; }
+
+/* Soft tinted badges */
+.badge-soft { --tone: var(--p); background: oklch(var(--tone) / 0.14); color: oklch(var(--tone)); }
+.badge-soft-accent { --tone: var(--a); }
+.badge-soft-violet { --tone: var(--p); }
+.badge-soft-quiet { --tone: var(--n); }
+[data-theme="nora-light"] .badge-soft-accent { color: color-mix(in oklch, oklch(var(--a)) 45%, black); }
+[data-theme="nora-dark"] .badge-soft-violet { --tone: var(--s); }
+[data-theme="nora-dark"] .badge-soft-quiet { --tone: var(--p); }
