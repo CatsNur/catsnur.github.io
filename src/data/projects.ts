@@ -12,6 +12,8 @@ export interface Project {
   // titles must match entries in publications.ts exactly (ignoring case and punctuation)
   publicationTitles: string[];
   repos: Repo[];
+  // talks, panels and similar; shown as a list under the publications
+  appearances?: { text: string; url: string }[];
 }
 
 // Each project here gets a page at /projects/<slug>.
@@ -24,6 +26,12 @@ export const projects: Project[] = [
     image: "/rayneo.png",
     publicationTitles: ["Visual Comfort During Context Switching in Naturalistic Tasks for AR Interaction"],
     repos: [],
+    appearances: [
+      {
+        text: "Panelist, \"AR/VR/MR Panel: Human Vision Science Tools for the Development of XR Systems\", SPIE Photonics West, January 2026",
+        url: "https://spie.org/photonics-west/event/ar-vr-mr-panel-human-vision-science-tools-for-the-development-of-xr-systems/7101202",
+      },
+    ],
   },
   {
     slug: "gaze-error-recognition",

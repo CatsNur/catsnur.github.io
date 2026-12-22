@@ -58,6 +58,23 @@ const highlight = (authors: string) => escape(authors).replace(/(Castner, N\.)/g
   </ol>
 
   {
+    project.appearances && project.appearances.length > 0 && (
+      <>
+        <h2>Talks and panels</h2>
+        <ul class="not-prose space-y-3">
+          {project.appearances.map((item) => (
+            <li class="pl-4 border-l-4 border-base-300">
+              <a href={item.url} target="_blank" rel="noopener" class="link link-hover">
+                {item.text}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </>
+    )
+  }
+
+  {
     project.repos.length > 0 && (
       <>
         <h2>Code on GitHub</h2>
