@@ -62,4 +62,22 @@ export const projects: Project[] = [
     ],
     repos: [],
   },
+  {
+    slug: "gaze-informed-action-recognition",
+    title: "Gaze-informed object sequences for egocentric action recognition",
+    description:
+      "Manually labeling areas of interest in dynamic scenes is time-consuming. Together with my Master's student Zhengyu Su, we developed a fully automatic pipeline in which gaze fixations guide the open-vocabulary detector YOLO-World to identify attended objects. These are encoded as temporally ordered token scanpaths and classified with a lightweight BiGRU, evaluated on the public EGTEA Gaze+ egocentric dataset. The pipeline relies on pretrained models and the code is openly available.",
+    image: "/gaze_action_recognition.jpg",
+    publicationTitles: [
+      "Gaze-informed Object Sequences for Egocentric Action Recognition using Deep Learning",
+      "MAM: Transfer learning for fully automatic video annotation and specialized detector creation",
+    ],
+    repos: [
+      {
+        name: "gaze-informed-action-recognition",
+        url: "https://github.com/CatsNur/gaze-informed-action-recognition",
+        description: "Implementation of a gaze-aware pipeline for egocentric action recognition.",
+      },
+    ],
+  },
 ];
