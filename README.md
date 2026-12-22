@@ -15,7 +15,9 @@ Personal academic portfolio of Dr. Nora Castner, live at <https://catsnur.github
 
 ## Development
 
-Requires Node.js 20 or newer.
+Requires Node.js 20 or newer. **Use npm only** (not pnpm or yarn): `npm install` refuses to run under other package managers, and the lockfile is `package-lock.json`. In WebStorm, set the package manager to npm under Settings, Languages & Frameworks, Node.js.
+
+**Do not run `npm update`, `npm install <pkg>@latest` or `npx npm-check-updates`.** The site is on Astro 4, and Astro 6 and newer need a content collections migration and Node 22 or newer, which would break the build. Add new packages with `npm install <package>`, then run `npm run build` before pushing.
 
 ```sh
 npm install

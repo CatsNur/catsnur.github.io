@@ -4,7 +4,11 @@
   "type": "module",
   "version": "3.0.0",
   "private": true,
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
+    "preinstall": "node -e \"if(!/^npm\\//.test(process.env.npm_config_user_agent||'')){console.error('\\nThis project uses npm only. Use: npm install / npm run dev\\n');process.exit(1)}\"",
     "dev": "astro dev",
     "start": "astro dev",
     "build": "astro build",

@@ -11,6 +11,11 @@ yarn-error.log*
 pnpm-debug.log*
 
 
+# this project uses npm only
+pnpm-lock.yaml
+pnpm-workspace.yaml
+yarn.lock
+
 # environment variables
 .env
 .env.production
