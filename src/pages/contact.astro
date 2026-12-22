@@ -2,7 +2,11 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 ---
 
-<BaseLayout title="Contact" sideBarActiveItemID="contact">
+<BaseLayout
+  title="Contact"
+  description="Contact details for Dr. Nora Castner, senior researcher at the ZEISS Vision Science Lab in Aalen and Tübingen, Germany."
+  sideBarActiveItemID="contact"
+>
     <div class="max-w-xl mx-auto px-4 py-10">
         <h1 class="text-3xl font-bold mb-6">Contact</h1>
 
@@ -32,10 +36,6 @@ import BaseLayout from "../layouts/BaseLayout.astro";
             nora.castner(at)zeiss.com
         </noscript>
 
-        <p>
-            Alternatively, you can contact me through professional networks or use the institutional contact form.
-        </p>
-
         <script>
             // Obfuscate email to avoid web scrapers
             const user = "nora.castner";
@@ -45,7 +45,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 
             const emailElem = document.getElementById("email");
             // Render clickable mailto link
-            emailElem.innerHTML = `<a href="mailto:${email}" class="text-blue-600 hover:underline">${emailDisplay}</a>`;
+            emailElem.innerHTML = `<a href="mailto:${email}" class="text-primary hover:underline">${emailDisplay}</a>`;
         </script>
     </div>
 </BaseLayout>

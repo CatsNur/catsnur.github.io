@@ -2,6 +2,7 @@
 title: "Expert gaze as a usability indicator of medical AI decision support systems: a preliminary study"
 description: "This study uses expert eye-tracking to evaluate how medical professionals interact with AI-assisted caries detection in bitewing X-rays, revealing that AI support changes attention patterns and may increase assessment time, providing insights for designing more usable clinical AI systems."
 pubDate: "Jul 27 2024"
+featuredOrder: 1
 heroImage: "/DentalET_usability.png"
 tags: ["Expertise","Eye Tracking","Medicine","Human-AI Interaction"]
 ---

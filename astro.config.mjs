@@ -8,4 +8,9 @@ export default defineConfig({
   site: 'https://catsnur.github.io',
   integrations: [mdx(), sitemap(), tailwind()],
   base: '/',
+  // old blog URLs (before the section was renamed to publications)
+  redirects: {
+    '/blog': '/publications/',
+    '/blog/[slug]': '/publications/[slug]',
+  },
 });

@@ -7,7 +7,7 @@ Personal academic portfolio of Dr. Nora Castner, live at <https://catsnur.github
 | Page | Source |
 | --- | --- |
 | Home | `src/pages/index.astro` |
-| Notable publications and the full publications list | `src/pages/blog/[...page].astro` |
+| Notable publications and the full publications list | `src/pages/publications/[...page].astro` |
 | Projects | `src/pages/projects.astro` |
 | Scanpath taxonomy (dissertation chapter) | `src/pages/projects/scanpath-taxonomy.astro` |
 | CV | `src/pages/cv.astro` |
@@ -28,9 +28,9 @@ npm run preview  # preview the build
 
 ## Updating content
 
-- **Notable publications:** add a Markdown file to `src/content/blog/`. The frontmatter fields are `title`, `description`, `pubDate`, `heroImage`, `badge` and `tags` (see `src/content/config.ts`).
-- **Full publications list:** add an entry to `src/data/publications.ts`, grouped by year. Each entry has `title`, `authors`, `venue`, `year`, an optional `url` and a `type` (Journal, Conference, Workshop, Preprint or Thesis). "Castner, N." is bolded automatically.
-- **Projects:** edit the cards in `src/pages/projects.astro` and the "Current Projects" cards in `src/pages/index.astro`. Tags link to the blog tag pages only when the card's `url` starts with `/blog/`.
+- **Notable publications:** add a Markdown file to `src/content/blog/`. The frontmatter fields are `title`, `description`, `pubDate`, `heroImage`, `badge`, `tags` and an optional `featuredOrder` (1 pins it to the top of the list). The author position ("First author", "Second of 5 authors") is read from the matching entry in `src/data/publications.ts`, so keep the titles the same.
+- **Full publications list:** add an entry to `src/data/publications.ts`, grouped by year. Each entry has `title`, `authors`, `venue`, `year`, an optional `url` and a `type` (Journal, Full conference paper, Short paper, Poster, Workshop paper, Preprint or Thesis). "Castner, N." is bolded automatically.
+- **Projects:** edit the cards in `src/pages/projects.astro` and the "Current Projects" cards in `src/pages/index.astro`. Pass `links={[{ label, href }]}` to add extra buttons (for example a code link) and `tagLinks` to turn tags into links to `/publications/tag/<tag>`.
 - **Scanpath taxonomy page:** the text and references live in `src/data/scanpath-taxonomy.md` and the figure in `public/scanpath_taxonomy.png`.
 - **CV:** edit `src/pages/cv.astro`. Timeline entries use `src/components/cv/TimeLine.astro`.
 - **Site title and description:** `src/config.ts`.

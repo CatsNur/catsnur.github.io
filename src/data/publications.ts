@@ -4,7 +4,7 @@ export interface Publication {
   venue: string;
   year: number;
   url?: string;
-  type?: "Journal" | "Conference" | "Workshop" | "Preprint" | "Thesis";
+  type?: "Journal" | "Full conference paper" | "Short paper" | "Poster" | "Workshop paper" | "Preprint" | "Thesis";
 }
 
 // Add entries here; the page groups them by year automatically.
@@ -15,8 +15,9 @@ export const publications: Publication[] = [
     authors: "Castner, N., Sauer, Y., Severitt, B. R., Agarwala, R., Wahl, S.",
     venue: "IEEE ISMAR 2026 (poster)",
     year: 2026,
-    type: "Conference",
-  },  {
+    type: "Poster",
+  },
+  {
     title: "A Real-Time Error Prevention System for Gaze-Based Interaction in Virtual Reality Based on Anomaly Detection",
     authors: "Severitt, B. R., Sauer, Y., Castner, N., Wahl, S.",
     venue: "Frontiers in Virtual Reality (arXiv:2601.15146)",
@@ -30,7 +31,7 @@ export const publications: Publication[] = [
     venue: "Proceedings of ETRA 2026, 1-3",
     year: 2026,
     url: "https://doi.org/10.1145/3797246.3805859",
-    type: "Conference",
+    type: "Poster",
   },
   // 2025
   {
@@ -47,7 +48,7 @@ export const publications: Publication[] = [
     venue: "Proceedings of ETRA 2025, 1-6",
     year: 2025,
     url: "https://doi.org/10.1145/3715669.3725895",
-    type: "Conference",
+    type: "Short paper",
   },
   // 2024
   {
@@ -88,7 +89,7 @@ export const publications: Publication[] = [
     venue: "IEEE AIxVR 2024, 90-96",
     year: 2024,
     url: "https://doi.org/10.1109/aixvr59861.2024.00020",
-    type: "Conference",
+    type: "Full conference paper",
   },
   {
     title: "Eye tracking data set of academics making an omelette: An egg-breaking work",
@@ -96,7 +97,7 @@ export const publications: Publication[] = [
     venue: "Proceedings of ETRA 2024, 1-3",
     year: 2024,
     url: "https://doi.org/10.1145/3649902.3655657",
-    type: "Conference",
+    type: "Poster",
   },
   {
     title: "Communication breakdown: Gaze-based prediction of system error for AI-assisted robotic arm simulated in VR",
@@ -104,7 +105,7 @@ export const publications: Publication[] = [
     venue: "Proceedings of ETRA 2024, 1-7",
     year: 2024,
     url: "https://doi.org/10.1145/3649902.3653339",
-    type: "Conference",
+    type: "Short paper",
   },
   // 2023
   {
@@ -121,7 +122,7 @@ export const publications: Publication[] = [
     venue: "Proceedings of the ACM on Human-Computer Interaction, 7(ETRA), 1-18",
     year: 2023,
     url: "https://doi.org/10.1145/3591130",
-    type: "Journal",
+    type: "Full conference paper",
   },
   {
     title: "Leveraging gaze for potential error prediction in AI-support systems: An exploratory analysis of interaction with a simulated robot",
@@ -129,7 +130,7 @@ export const publications: Publication[] = [
     venue: "Companion Publication of ICMI 2023, 56-60",
     year: 2023,
     url: "https://doi.org/10.1145/3610661.3617163",
-    type: "Conference",
+    type: "Short paper",
   },
   {
     title: "Watch out for those bananas! Gaze Based Mario Kart Performance Classification",
@@ -137,7 +138,7 @@ export const publications: Publication[] = [
     venue: "Proceedings of ETRA 2023, 1-2",
     year: 2023,
     url: "https://doi.org/10.1145/3588015.3590136",
-    type: "Conference",
+    type: "Poster",
   },
   {
     title: "Old or Modern? A Computational Model for Classifying Poem Comprehension using Microsaccades",
@@ -145,7 +146,7 @@ export const publications: Publication[] = [
     venue: "Proceedings of ETRA 2023, 1-2",
     year: 2023,
     url: "https://doi.org/10.1145/3588015.3590112",
-    type: "Conference",
+    type: "Poster",
   },
   {
     title: "Leveraging Eye Tracking in Digital Classrooms: A Step Towards Multimodal Model for Learning Assistance",
@@ -153,7 +154,7 @@ export const publications: Publication[] = [
     venue: "Proceedings of ETRA 2023, 1-6",
     year: 2023,
     url: "https://doi.org/10.1145/3588015.3589197",
-    type: "Conference",
+    type: "Short paper",
   },
   // 2022
   {
@@ -170,7 +171,7 @@ export const publications: Publication[] = [
     venue: "Proceedings of ETRA 2022, 1-3",
     year: 2022,
     url: "https://doi.org/10.1145/3517031.3531634",
-    type: "Conference",
+    type: "Poster",
   },
   {
     title: "LSTMs can distinguish dental expert saccade behavior with high \"plaque-urracy\"",
@@ -178,7 +179,7 @@ export const publications: Publication[] = [
     venue: "Proceedings of ETRA 2022, 1-7",
     year: 2022,
     url: "https://doi.org/10.1145/3517031.3529631",
-    type: "Conference",
+    type: "Short paper",
   },
   // 2021
   {
@@ -212,7 +213,7 @@ export const publications: Publication[] = [
     venue: "Proceedings of ETRA 2020, 1-10",
     year: 2020,
     url: "https://doi.org/10.1145/3379155.3391320",
-    type: "Conference",
+    type: "Full conference paper",
   },
   {
     title: "A MinHash approach for fast scanpath classification",
@@ -220,7 +221,7 @@ export const publications: Publication[] = [
     venue: "Proceedings of ETRA 2020, 1-9",
     year: 2020,
     url: "https://doi.org/10.1145/3379155.3391325",
-    type: "Conference",
+    type: "Full conference paper",
   },
   {
     title: "Exploiting the GBVS for saliency aware gaze heatmaps",
@@ -228,7 +229,7 @@ export const publications: Publication[] = [
     venue: "Proceedings of ETRA 2020 (Short Papers), 1-5",
     year: 2020,
     url: "https://doi.org/10.1145/3379156.3391367",
-    type: "Conference",
+    type: "Short paper",
   },
   {
     title: "Gaze and visual scanpath features for data-driven expertise recognition in medical image inspection",
@@ -244,7 +245,7 @@ export const publications: Publication[] = [
     venue: "Proceedings of ETRA 2019, 1-4",
     year: 2019,
     url: "https://doi.org/10.1145/3314111.3323074",
-    type: "Conference",
+    type: "Short paper",
   },
   {
     title: "Ferns for area of interest free scanpath classification",
@@ -252,21 +253,21 @@ export const publications: Publication[] = [
     venue: "Proceedings of ETRA 2019, 1-5",
     year: 2019,
     url: "https://doi.org/10.1145/3314111.3319826",
-    type: "Conference",
+    type: "Short paper",
   },
   {
     title: "Using eye tracking to evaluate the learning performance in text reading",
     authors: "Gao, H., Appel, T., Castner, N., Kasneci, E.",
     venue: "ECEM 2019 (poster), Journal of Eye Movement Research, 12(7), 347",
     year: 2019,
-    type: "Conference",
+    type: "Poster",
   },
   {
     title: "Don't Rely on the Pupils: Cognitive load indication in student and expert dentists",
     authors: "Castner, N., Appel, T., Eder, T., Richter, J., Keutel, C., Scheiter, K., Kasneci, E., Hüttig, F.",
     venue: "ECEM 2019 (poster), Journal of Eye Movement Research, 12(7), 202",
     year: 2019,
-    type: "Conference",
+    type: "Poster",
   },
   // 2018
   {
@@ -275,7 +276,7 @@ export const publications: Publication[] = [
     venue: "Workshop on Modeling Cognitive Processes from Multimodal Data, 1-6",
     year: 2018,
     url: "https://doi.org/10.1145/3279810.3279844",
-    type: "Workshop",
+    type: "Workshop paper",
   },
   {
     title: "Histogram of oriented velocities for eye movement detection",
@@ -283,7 +284,7 @@ export const publications: Publication[] = [
     venue: "Workshop on Modeling Cognitive Processes from Multimodal Data, 1-6",
     year: 2018,
     url: "https://doi.org/10.1145/3279810.3279843",
-    type: "Workshop",
+    type: "Workshop paper",
   },
   {
     title: "Overlooking: the nature of gaze behavior and anomaly detection in expert dentists",
@@ -291,7 +292,7 @@ export const publications: Publication[] = [
     venue: "Workshop on Modeling Cognitive Processes from Multimodal Data, 1-6",
     year: 2018,
     url: "https://doi.org/10.1145/3279810.3279845",
-    type: "Workshop",
+    type: "Workshop paper",
   },
   {
     title: "Scanpath comparison in medical image reading skills of dental students: distinguishing stages of expertise development",
@@ -299,7 +300,7 @@ export const publications: Publication[] = [
     venue: "Proceedings of ETRA 2018, 1-9",
     year: 2018,
     url: "https://doi.org/10.1145/3204493.3204550",
-    type: "Conference",
+    type: "Full conference paper",
   },
   {
     title: "Development and evaluation of a gaze feedback system integrated into EyeTrace",
@@ -307,7 +308,7 @@ export const publications: Publication[] = [
     venue: "Proceedings of ETRA 2018, 1-5",
     year: 2018,
     url: "https://doi.org/10.1145/3204493.3204561",
-    type: "Conference",
+    type: "Short paper",
   },
   {
     title: "MAM: Transfer learning for fully automatic video annotation and specialized detector creation",
@@ -315,7 +316,7 @@ export const publications: Publication[] = [
     venue: "European Conference on Computer Vision (ECCV) Workshops, 375-388",
     year: 2018,
     url: "https://doi.org/10.1007/978-3-030-11021-5_23",
-    type: "Workshop",
+    type: "Workshop paper",
   },
   {
     title: "Eye movement simulation and detector creation to reduce laborious parameter adjustments",
@@ -339,6 +340,6 @@ export const publications: Publication[] = [
     authors: "Castner, N., Eivazi, S., Scheiter, K., Kasneci, E.",
     venue: "Eye Tracking Enhanced Learning (ETEL 2017)",
     year: 2017,
-    type: "Workshop",
+    type: "Workshop paper",
   },
 ];

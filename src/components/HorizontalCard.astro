@@ -1,47 +1,88 @@
 ---
-const { title, img, desc, url, badge, badgeTone = "violet", tags, target = "_blank" } = Astro.props;
 import { Image } from "astro:assets";
-const tag_url = url.split("/").slice(0, -1).join("/") + "/tag";
+import tagSlug from "../lib/tagSlug";
+
+const {
+  title,
+  img,
+  desc,
+  url,
+  badge,
+  badgeTone = "violet",
+  tags,
+  tagLinks = false,
+  byline,
+  links = [],
+  target = "_blank",
+} = Astro.props;
+const linked = !!url && url !== "#";
+const external = target === "_blank";
 ---
 
-<div
-  class="rounded-lg bg-base-100 hover:shadow-xl transition ease-in-out hover:scale-[102%]"
->
-  <a href={url} target={target}>
-    <div class="hero-content flex-col md:flex-row">
+<div class="relative rounded-lg bg-base-100 hover:shadow-xl transition ease-in-out hover:scale-[102%]">
+  <div class="hero-content flex-col md:flex-row">
+    {
+      img && (
+        <Image
+          src={img}
+          width={750}
+          height={422}
+          format="webp"
+          alt={title}
+          class="max-w-full md:max-w-[13rem] rounded-lg"
+        />
+      )
+    }
+    <div class="grow w-full">
+      <h1 class="text-xl font-medium">
+        {
+          linked ? (
+            <a
+              href={url}
+              target={target}
+              rel={external ? "noopener" : undefined}
+              class="after:absolute after:inset-0 after:content-['']"
+            >
+              {title}
+            </a>
+          ) : (
+            title
+          )
+        }
+        {badge && <div class={`badge badge-soft badge-soft-${badgeTone} border-0 mx-2`}>{badge}</div>}
+      </h1>
+      {byline && <div class="text-sm font-medium text-primary">{byline}</div>}
+      <p class="py-1 text-1xl text-base-content/70">{desc}</p>
       {
-        img && (
-          <Image
-            src={img}
-            width={750}
-            height={422}
-            format="webp"
-            alt={title}
-            class="max-w-full md:max-w-[13rem] rounded-lg"
-          />
+        links.length > 0 && (
+          <div class="flex flex-wrap gap-2 py-1">
+            {links.map((link) => (
+              <a
+                href={link.href}
+                target="_blank"
+                rel="noopener"
+                class="relative z-10 btn btn-quiet btn-xs"
+              >
+                {link.label}
+              </a>
+            ))}
+          </div>
         )
       }
-      <div class="grow w-full">
-        <h1 class="text-xl font-medium">
-          {title}
-          {badge && <div class={`badge badge-soft badge-soft-${badgeTone} border-0 mx-2`}>{badge}</div>}
-        </h1>
-        <p class="py-1 text-1xl text-base-content/70">{desc}</p>
-        <div class="card-actions justify-end">
-          {
-            tags &&
-              tags.map((tag) =>
-                url.startsWith("/blog/") ? (
-                  <a href={`${tag_url}/${tag}`} class="badge badge-outline">
-                    {tag}
-                  </a>
-                ) : (
-                  <span class="badge badge-outline">{tag}</span>
-                )
+      <div class="card-actions justify-end">
+        {
+          tags &&
+            tags.map((tag) =>
+              tagLinks ? (
+                <a href={`/publications/tag/${tagSlug(tag)}`} class="relative z-10 badge badge-outline">
+                  {tag}
+                </a>
+              ) : (
+                <span class="badge badge-outline">{tag}</span>
               )
-          }
-        </div>
+            )
+        }
       </div>
     </div>
-  </a>
+  </div>
 </div>

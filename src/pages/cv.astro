@@ -3,7 +3,11 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import TimeLineElement from "../components/cv/TimeLine.astro";
 ---
 
-<BaseLayout title="Castner Resume" sideBarActiveItemID="cv">
+<BaseLayout
+  title="CV"
+  description="Curriculum vitae of Dr. Nora Castner: education, research experience at ZEISS and the University of Tübingen, academic service, and research profile in eye tracking and human-centric AI."
+  sideBarActiveItemID="cv"
+>
   <div class="mb-5">
     <div class="text-3xl w-full font-bold">Profile</div>
   </div>
@@ -47,15 +51,14 @@ import TimeLineElement from "../components/cv/TimeLine.astro";
 
   <div class="time-line-container mb-10">
     <TimeLineElement
-      title="Postdoctoral Researcher in Digital Visual Healthcare in Human Centric AI at ZEISS Vision Science Lab"
-      subtitle="From May 2023 till May 2026 at Carl Zeiss Vision International GmbH, Aalen, Germany"
+      title="Senior Researcher in Digital Visual Healthcare and Human-Centric AI at ZEISS Vision Science Lab"
+      subtitle="From May 2023 to present at Carl Zeiss Vision International GmbH, Aalen, Germany"
     >
       <ul class="list-disc ml-5 space-y-1">
         <li>Contributed to cross-European digital health innovation as researcher for MAIA (Horizon Europe grant 101114853), delivering key research outputs and consortium milestones.</li>
         <li>Engineered immersive VR/AR simulations with a novel gaze-based error prediction paradigm for real-time interaction.</li>
         <li>Provided informal supervision and mentorship to PhD, Master's, and Bachelor's students, guiding research design and technical development.</li>
         <li>Delivered university lectures and invited talks, effectively communicating complex research to academic and industry audiences.</li>
-        <li>Full Paper Chair for ACM ETRA 2025 & 2026; Committee Member with Tübingen Women in Machine Learning (TwiML) 2024; PLOS One Editor</li>
       </ul>
     </TimeLineElement>
 
@@ -94,6 +97,17 @@ import TimeLineElement from "../components/cv/TimeLine.astro";
       </ul>
     </TimeLineElement>
   </div>
+
+  <div class="mb-5">
+    <div class="text-3xl w-full font-bold">Service</div>
+  </div>
+
+  <ul class="list-disc ml-6 mb-10 space-y-1">
+    <li><strong>ACM ETRA</strong> (Eye Tracking Research &amp; Applications): Full Paper Chair, 2025 and 2026</li>
+    <li><strong>ACM ETRA 2023:</strong> Co-organizer, conference hosted at the University of Tübingen</li>
+    <li><strong>PLOS ONE:</strong> Academic Editor</li>
+    <li><strong>Tübingen Women in Machine Learning (TwiML):</strong> Committee Member, 2024</li>
+  </ul>
 
   <div class="mb-5">
     <div class="text-3xl w-full font-bold">Certifications</div>
