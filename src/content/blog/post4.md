@@ -3,7 +3,6 @@ title: "A MinHash approach for fast scanpath classification"
 description: "We introduce a MinHash-based method for efficient scanpath similarity, achieving competitive clustering and classification with constant memory and fast runtime, suitable for real-time or large-scale analysis"
 pubDate: "June 2 2020"
 heroImage: "/minhash.png"
-badge: "Best Paper Award"
 tags: ["Eye Tracking", "Scanpath Analysis","Deep Learning/Machine Learning"]
 ---
 

@@ -3,7 +3,6 @@ title: "Pupil diameter differentiates expertise in dental radiography visual sea
 description: "This study measured pupil responses to anomalies in dental radiographs, revealing that experts’ pupil dilation scales with anomaly difficulty while students show uniformly higher dilation. These findings indicate that experts allocate cognitive load proportionally to task difficulty, whereas students experience consistently elevated load."
 pubDate: "May 29 2020"
 heroImage: "/plosOne.png"
-badge: "Publicly Available Dataset"
 tags: ["Eye Tracking", "Expertise","Medicine","Cognitive Load"]
 ---
 

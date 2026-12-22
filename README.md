@@ -28,8 +28,10 @@ npm run preview  # preview the build
 
 ## Updating content
 
-- **Notable publications:** add a Markdown file to `src/content/blog/`. The frontmatter fields are `title`, `description`, `pubDate`, `heroImage`, `badge`, `tags` and an optional `featuredOrder` (1 pins it to the top of the list). The author position ("First author", "Second of 5 authors") is read from the matching entry in `src/data/publications.ts`, so keep the titles the same.
+- **Notable publications:** add a Markdown file to `src/content/blog/`. The frontmatter fields are `title`, `description`, `pubDate`, `heroImage`, `tags` and an optional `featuredOrder` (1 pins it to the top of the list). Badges are read from the matching entry in `src/data/publications.ts`, so keep the titles the same.
 - **Full publications list:** add an entry to `src/data/publications.ts`, grouped by year. Each entry has `title`, `authors`, `venue`, `year`, an optional `url` and a `type` (Journal, Full conference paper, Short paper, Poster, Workshop paper, Preprint or Thesis). "Castner, N." is bolded automatically.
+- **Badges:** only four kinds are used: Best Paper, First author, Dataset and Code. "First author" is added automatically from the author list; add `badges: ["Best Paper" | "Dataset" | "Code"]` to an entry in `src/data/publications.ts` for the others. The `badge` frontmatter field in blog posts is no longer shown.
+- **Project pages:** add an entry to `src/data/projects.ts` (slug, description, related publication titles, public repos), then point the card's `url` at `/projects/<slug>`.
 - **Projects:** edit the cards in `src/pages/projects.astro` and the "Current Projects" cards in `src/pages/index.astro`. Pass `links={[{ label, href }]}` to add extra buttons (for example a code link) and `tagLinks` to turn tags into links to `/publications/tag/<tag>`.
 - **Scanpath taxonomy page:** the text and references live in `src/data/scanpath-taxonomy.md` and the figure in `public/scanpath_taxonomy.png`.
 - **CV:** edit `src/pages/cv.astro`. Timeline entries use `src/components/cv/TimeLine.astro`.

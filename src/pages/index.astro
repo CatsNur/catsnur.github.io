@@ -10,22 +10,18 @@ const last_posts = posts.slice(0, 3);
 ---
 
 <BaseLayout sideBarActiveItemID="home">
-  <div class="pb-12 mt-5">
-    <div class="text-xl py-1 text-base-content/60">Dr.</div>
-    <div class="text-5xl font-normal tracking-tight">Nora Castner</div>
+  <div class="pb-10 mt-5">
+    <h1 class="text-5xl md:text-6xl font-bold tracking-tight">Dr. Nora Castner</h1>
     <div class="text-3xl py-3 font-normal hero-subtitle">Senior researcher at ZEISS</div>
     <div class="py-2">
-      <text class="text-lg text-base-content/70 leading-relaxed">
+      <p class="text-lg text-base-content/70 leading-relaxed">
         I am a senior researcher at the ZEISS Vision Science Lab, specializing in digital visual healthcare and human-centric AI. 
         With a strong background in eye tracking and scanpath modeling, I collaborate with interdisciplinary teams to advance medical AI 
         applications and enhance user experience through innovative research.
-      </text>
+      </p>
     </div>
     <div class="mt-8 flex flex-wrap gap-3">
-      <a class="btn btn-primary normal-case font-normal rounded-xl" href="https://scholar.google.com/citations?user=eQ0_I_MAAAAJ&hl=en&oi=ao" target="_blank">
-        Google Scholar
-      </a>
-      <a class="btn btn-quiet" href="https://www.linkedin.com/in/nora-castner-ph-d/" target="_blank">LinkedIn</a>
+      <a class="btn btn-primary normal-case font-normal rounded-xl" href="/publications/">Publications</a>
       <a class="btn btn-quiet" href="https://www.eye-tuebingen.de/labs/main-labs/zeiss-vision-science-lab" target="_blank">
         ZEISS Vision Science Lab
       </a>
@@ -39,7 +35,7 @@ const last_posts = posts.slice(0, 3);
   <HorizontalCard
       title="Interaction in AR"
       img="/ar_blur_comparison.png"
-      desc="Scientific consultant for ZEISS on visual comfort in augmented reality. We look at blur perception and task performance when users switch between virtual and real content, and how blur-related cognitive load (EEG, blink rate) fits into AR, evaluated on commercial devices (ISMAR 2026 poster)."
+      desc="Scientific consultant for ZEISS on visual comfort in augmented reality. We study how blur and cognitive load affect people switching between virtual and real content. Result: focal distance did not significantly change fatigue or performance, but blur was reported significantly more at 0 D than at 1.5 D (ISMAR 2026 poster)."
       url="/projects/visual-comfort-ar"
       target="_self"
       badge="NEW"
@@ -50,7 +46,7 @@ const last_posts = posts.slice(0, 3);
   <HorizontalCard
       title="MAIA transitioning to GLIDE"
       img="/maia.png"
-      desc= "My research at the ZVSL was part of MAIA, focusing on bidirectional communication with an AI system allowing adaptive sensorimotor control for assistive robotic devices.       This project has recently transitioned to GLIDE, a follow-up proposal submitted in September 2026."
+      desc="My research at the ZVSL was part of MAIA, focusing on bidirectional communication with an AI system for adaptive sensorimotor control of assistive robotic devices. It has transitioned to GLIDE, a follow-up proposal submitted in September 2026. Result: public code for gaze-based interaction and error detection on HoloLens 2."
       url="https://site.unibo.it/maia-fetproact/en"
             links={[{ label: "Code on GitHub", href: "https://github.com/CatsNur/Maia_gaze4holo" }]}
       badge="ERC Funded"
@@ -61,7 +57,7 @@ const last_posts = posts.slice(0, 3);
   <HorizontalCard
       title="ETRA"
       img="/LOGO-ETRA26.png"
-      desc="Currently one of the full paper chairs for ETRA 2026. I have been actively involved in various roles at ETRA since 2022, with significant contributions when it was held in Tübingen, Germany in 2023."
+      desc="Currently one of the full paper chairs for ETRA 2026. I have held roles at ETRA since 2022, including co-organizing the 2023 conference in Tübingen."
       url="https://etra.acm.org/2026/"
       badge="Conference"
       badgeTone="quiet"

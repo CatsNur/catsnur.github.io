@@ -1,6 +1,7 @@
 ---
 import { Image } from "astro:assets";
 import tagSlug from "../lib/tagSlug";
+import { badgeTone as tones } from "../lib/badges";
 
 const {
   title,
@@ -11,7 +12,7 @@ const {
   badgeTone = "violet",
   tags,
   tagLinks = false,
-  byline,
+  badges = [],
   links = [],
   target = "_blank",
 } = Astro.props;
@@ -50,8 +51,8 @@ const external = target === "_blank";
           )
         }
         {badge && <div class={`badge badge-soft badge-soft-${badgeTone} border-0 mx-2`}>{badge}</div>}
+        {badges.map((b) => <div class={`badge badge-soft badge-soft-${tones[b]} border-0 ml-2`}>{b}</div>)}
       </h1>
-      {byline && <div class="text-sm font-medium text-primary">{byline}</div>}
       <p class="py-1 text-1xl text-base-content/70">{desc}</p>
       {
         links.length > 0 && (

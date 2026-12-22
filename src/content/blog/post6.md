@@ -3,7 +3,6 @@ title: "Visual Comfort During Context Switching in Naturalistic Tasks for AR Int
 description: "Ten participants rebuilt toy-brick models using AR instructions on the RayNeo X3 Pro with four different focal distances. Focal distance did not significantly affect fatigue or performance, but blur was reported significantly more at 0 D than at 1.5 D."
 pubDate: "October 2026"
 heroImage: "/ismar_ar_comfort.png"
-badge: "IEEE ISMAR"
 tags: ["Augmented Reality","Visual Fatigue","Attention","Human-Computer Interaction"]
 ---
 

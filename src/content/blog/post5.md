@@ -3,7 +3,6 @@ title: "From Lenses to Living Rooms: A Policy Brief on Eye Tracking in XR Before
 description: "This paper examines the privacy and fairness risks of eye-tracking in emerging XR devices and presents accessible guidelines to inform the public and policymakers on responsible, privacy-centered use of gaze data."
 pubDate: "February 28 2024"
 heroImage: "/vr.png"
-badge: "IEEE"
 tags: ["Eye Tracking", "Virtual Reality","Ethics"]
 ---
 

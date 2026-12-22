@@ -5,6 +5,8 @@ export interface Publication {
   year: number;
   url?: string;
   type?: "Journal" | "Full conference paper" | "Short paper" | "Poster" | "Workshop paper" | "Preprint" | "Thesis";
+  // "First author" is added automatically from the author list
+  badges?: Array<"Best Paper" | "Dataset" | "Code">;
 }
 
 // Add entries here; the page groups them by year automatically.
@@ -27,6 +29,7 @@ export const publications: Publication[] = [
   },
   {
     title: "Gaze-informed Object Sequences for Egocentric Action Recognition using Deep Learning",
+    badges: ["Code"],
     authors: "Castner, N., Su, Z., Wahl, S.",
     venue: "Proceedings of ETRA 2026, 1-3",
     year: 2026,
@@ -93,6 +96,7 @@ export const publications: Publication[] = [
   },
   {
     title: "Eye tracking data set of academics making an omelette: An egg-breaking work",
+    badges: ["Dataset"],
     authors: "Sauer, Y., Agarwala, R., Lenhart, P., Lendway, R., Severitt, B., Neugebauer, A., Hosp, B. W., Castner, N., Wahl, S.",
     venue: "Proceedings of ETRA 2024, 1-3",
     year: 2024,
@@ -193,6 +197,7 @@ export const publications: Publication[] = [
   // 2020
   {
     title: "Pupil diameter differentiates expertise in dental radiography visual search",
+    badges: ["Dataset"],
     authors: "Castner, N., Appel, T., Eder, T., Richter, J., Scheiter, K., Keutel, C., Hüttig, F., Duchowski, A., Kasneci, E.",
     venue: "PLOS ONE, 15(5), e0223941",
     year: 2020,
@@ -217,6 +222,7 @@ export const publications: Publication[] = [
   },
   {
     title: "A MinHash approach for fast scanpath classification",
+    badges: ["Best Paper"],
     authors: "Geisler, D., Castner, N., Kasneci, G., Kasneci, E.",
     venue: "Proceedings of ETRA 2020, 1-9",
     year: 2020,
