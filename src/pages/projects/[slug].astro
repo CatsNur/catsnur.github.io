@@ -1,0 +1,77 @@
+---
+import PostLayout from "../../layouts/PostLayout.astro";
+import { projects } from "../../data/projects";
+import { publications } from "../../data/publications";
+
+export function getStaticPaths() {
+  return projects.map((project) => ({ params: { slug: project.slug }, props: { project } }));
+}
+
+const { project } = Astro.props;
+
+const norm = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "");
+const related = project.publicationTitles.map((title) => {
+  const pub = publications.find((p) => norm(p.title) === norm(title));
+  if (!pub) throw new Error(`Project "${project.slug}" lists an unknown publication: ${title}`);
+  return pub;
+});
+related.sort((a, b) => b.year - a.year);
+
+const escape = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+const highlight = (authors: string) => escape(authors).replace(/(Castner, N\.)/g, "<strong>$1</strong>");
+---
+
+<PostLayout
+  title={project.title}
+  description={project.description}
+  heroImage={project.image}
+  tags={[]}
+  backHref="/projects"
+  backLabel="Back to projects"
+>
+  <p>{project.description}</p>
+
+  <h2>Related publications</h2>
+  <ol class="not-prose space-y-4">
+    {
+      related.map((pub) => (
+        <li class="pl-4 border-l-4 border-base-300">
+          <div class="font-semibold">
+            {pub.url ? (
+              <a href={pub.url} target="_blank" rel="noopener" class="link link-hover">
+                {pub.title}
+              </a>
+            ) : (
+              pub.title
+            )}
+          </div>
+          <div class="text-sm opacity-80" set:html={highlight(pub.authors)} />
+          <div class="text-sm mt-1">
+            {pub.type && <span class="badge badge-sm badge-outline mr-2">{pub.type}</span>}
+            <span class="italic opacity-70">
+              {pub.venue}, {pub.year}
+            </span>
+          </div>
+        </li>
+      ))
+    }
+  </ol>
+
+  {
+    project.repos.length > 0 && (
+      <>
+        <h2>Code on GitHub</h2>
+        <ul class="not-prose space-y-3">
+          {project.repos.map((repo) => (
+            <li class="pl-4 border-l-4 border-base-300">
+              <a href={repo.url} target="_blank" rel="noopener" class="link link-hover font-semibold">
+                {repo.name}
+              </a>
+              <div class="text-sm opacity-80">{repo.description}</div>
+            </li>
+          ))}
+        </ul>
+      </>
+    )
+  }
+</PostLayout>
